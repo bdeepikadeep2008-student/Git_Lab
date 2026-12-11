@@ -1,1 +1,6 @@
+<<<<<<< HEAD
 my first git program
+=======
+this is my first git lab
+fifth program
+>>>>>>> 9c85382dc4488fc7463bf41a679aabae276afbde
